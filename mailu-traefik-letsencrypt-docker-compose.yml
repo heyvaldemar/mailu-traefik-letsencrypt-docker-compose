@@ -16,7 +16,7 @@ x-images:
   oletools: &oletools-image ${OLETOOLS_IMAGE_TAG:-ghcr.io/mailu/oletools:${OLETOOLS_IMAGE_VERSION:-2024.06.76@sha256:33fd78716d249a3408047d82c4fda78013fd418baaa5a4d21c02a7b01887a313}}
   fts-attachments: &fts-attachments-image ${FTS_ATTACHMENTS_IMAGE_TAG:-apache/tika:${FTS_ATTACHMENTS_IMAGE_VERSION:-latest-full@sha256:12a6b0332f1c047dc80489f336ca39fb2332e1810e75cc84e7b07a9b502c1cb0}}
   antispam: &antispam-image ${ANTISPAM_IMAGE_TAG:-ghcr.io/mailu/rspamd:${ANTISPAM_IMAGE_VERSION:-2024.06.76@sha256:56b93904a863f25b706a9613d75aaa462be382cf2a82746aca7a1e91657335b1}}
-  antivirus: &antivirus-image ${ANTIVIRUS_IMAGE_TAG:-clamav/clamav-debian:${ANTIVIRUS_IMAGE_VERSION:-1.4@sha256:fce5b25d322736e707fcee5bcdeb0a2ea8c2994c28d3b24b10b516bf21846ede}}
+  antivirus: &antivirus-image ${ANTIVIRUS_IMAGE_TAG:-clamav/clamav-debian:${ANTIVIRUS_IMAGE_VERSION:-1.4@sha256:72cf8d43f4479f38c30bc76010e6d2659ef627df23e578948169f3498f60ef29}}
   webdav: &webdav-image ${WEBDAV_IMAGE_TAG:-ghcr.io/mailu/radicale:${WEBDAV_IMAGE_VERSION:-2024.06.76@sha256:bdb5a28fb4cba349a84d78c00e6163d3e0a5f1cbaae8bf2a517745fe7feaaf0d}}
   fetchmail: &fetchmail-image ${FETCHMAIL_IMAGE_TAG:-ghcr.io/mailu/fetchmail:${FETCHMAIL_IMAGE_VERSION:-2024.06.76@sha256:2973df93c1fb98b91b7a497e3baad17bb4bd309a0975deb9beee782c294f09f3}}
   webmail: &webmail-image ${WEBMAIL_IMAGE_TAG:-ghcr.io/mailu/webmail:${WEBMAIL_IMAGE_VERSION:-2024.06.76@sha256:f1c50918d9317e8bedd7e4445efdbe55c59c836f9b8e95d55fdd842ef48ba8c3}}
