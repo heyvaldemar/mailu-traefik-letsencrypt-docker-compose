@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [1.8.47] - 2026-12-01
+
 ### Security
 
 - **`clamav/clamav-debian:1.4` was rebuilt upstream**; the pin moved from `sha256:fce5b25d3227…` to `sha256:72cf8d43f447…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
@@ -729,7 +733,8 @@ v1.2.0.
   admin UI and webmail through Traefik plus a live SMTP banner through
   the TCP router.
 
-[Unreleased]: https://github.com/heyvaldemar/mailu-traefik-letsencrypt-docker-compose/compare/v1.8.46...HEAD
+[Unreleased]: https://github.com/heyvaldemar/mailu-traefik-letsencrypt-docker-compose/compare/v1.8.47...HEAD
+[1.8.47]: https://github.com/heyvaldemar/mailu-traefik-letsencrypt-docker-compose/compare/v1.8.46...v1.8.47
 [1.8.46]: https://github.com/heyvaldemar/mailu-traefik-letsencrypt-docker-compose/compare/v1.8.45...v1.8.46
 [1.8.45]: https://github.com/heyvaldemar/mailu-traefik-letsencrypt-docker-compose/compare/v1.8.44...v1.8.45
 [1.8.44]: https://github.com/heyvaldemar/mailu-traefik-letsencrypt-docker-compose/compare/v1.8.43...v1.8.44
