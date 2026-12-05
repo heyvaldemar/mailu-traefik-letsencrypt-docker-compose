@@ -9,6 +9,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **`ghcr.io/mailu/webmail:2024.06.76` moved to `ghcr.io/mailu/webmail:2024.06.77`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
+- **`ghcr.io/mailu/radicale:2024.06.76` moved to `ghcr.io/mailu/radicale:2024.06.77`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
+- **`ghcr.io/mailu/postfix:2024.06.76` moved to `ghcr.io/mailu/postfix:2024.06.77`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
+- **`ghcr.io/mailu/unbound:2024.06.76` moved to `ghcr.io/mailu/unbound:2024.06.77`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
+- **`ghcr.io/mailu/oletools:2024.06.76` moved to `ghcr.io/mailu/oletools:2024.06.77`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
+- **`ghcr.io/mailu/dovecot:2024.06.76` moved to `ghcr.io/mailu/dovecot:2024.06.77`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
+- **`ghcr.io/mailu/nginx:2024.06.76` moved to `ghcr.io/mailu/nginx:2024.06.77`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
+- **`ghcr.io/mailu/fetchmail:2024.06.76` moved to `ghcr.io/mailu/fetchmail:2024.06.77`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
+- **`ghcr.io/mailu/rspamd:2024.06.76` moved to `ghcr.io/mailu/rspamd:2024.06.77`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
+- **`ghcr.io/mailu/admin:2024.06.76` moved to `ghcr.io/mailu/admin:2024.06.77`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
 - **Traefik 3.7 moved to 3.8.** Traefik 3.7 left support on 2026-11-23; 3.8.0 is the supported line. The pin moved from `3.7` to `3.8@sha256:00c9734983e7…` (the multi-arch index digest, checked against Docker Hub). Nothing in this template's Traefik configuration is on the 3.8 migration list: the changes are to the Kubernetes Gateway API and Ingress-NGINX providers, wildcard ACME hosts, BasicAuth passwords over 1024 bytes and path-sanitising edge cases. Deployment Verification runs the stack on it.
 
 ## [1.8.47] - 2026-12-01
