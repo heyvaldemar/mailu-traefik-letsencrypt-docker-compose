@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [1.8.49] - 2026-12-06
+
 ### Changed
 
 - **`ghcr.io/mailu/webmail:2024.06.77` moved to `ghcr.io/mailu/webmail:2024.06.78`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
@@ -760,7 +764,8 @@ v1.2.0.
   admin UI and webmail through Traefik plus a live SMTP banner through
   the TCP router.
 
-[Unreleased]: https://github.com/heyvaldemar/mailu-traefik-letsencrypt-docker-compose/compare/v1.8.48...HEAD
+[Unreleased]: https://github.com/heyvaldemar/mailu-traefik-letsencrypt-docker-compose/compare/v1.8.49...HEAD
+[1.8.49]: https://github.com/heyvaldemar/mailu-traefik-letsencrypt-docker-compose/compare/v1.8.48...v1.8.49
 [1.8.48]: https://github.com/heyvaldemar/mailu-traefik-letsencrypt-docker-compose/compare/v1.8.47...v1.8.48
 [1.8.47]: https://github.com/heyvaldemar/mailu-traefik-letsencrypt-docker-compose/compare/v1.8.46...v1.8.47
 [1.8.46]: https://github.com/heyvaldemar/mailu-traefik-letsencrypt-docker-compose/compare/v1.8.45...v1.8.46
