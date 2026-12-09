@@ -14,7 +14,7 @@ x-images:
   imap: &imap-image ${IMAP_IMAGE_TAG:-ghcr.io/mailu/dovecot:${IMAP_IMAGE_VERSION:-2024.06.78@sha256:84a0e3027f401cf0096ac1e5cbe0f10c6518d13af27c13fa4c236f3aabb4adaa}}
   smtp: &smtp-image ${SMTP_IMAGE_TAG:-ghcr.io/mailu/postfix:${SMTP_IMAGE_VERSION:-2024.06.78@sha256:b2a3ee2f512b579eef589c40646ae5c50b974e7f427b62b7308f4bd788c586fa}}
   oletools: &oletools-image ${OLETOOLS_IMAGE_TAG:-ghcr.io/mailu/oletools:${OLETOOLS_IMAGE_VERSION:-2024.06.78@sha256:6a9c6dc29440d70eda064492209d41ff99fce4f100179977dcceb6d44ed8e9aa}}
-  fts-attachments: &fts-attachments-image ${FTS_ATTACHMENTS_IMAGE_TAG:-apache/tika:${FTS_ATTACHMENTS_IMAGE_VERSION:-latest-full@sha256:12a6b0332f1c047dc80489f336ca39fb2332e1810e75cc84e7b07a9b502c1cb0}}
+  fts-attachments: &fts-attachments-image ${FTS_ATTACHMENTS_IMAGE_TAG:-apache/tika:${FTS_ATTACHMENTS_IMAGE_VERSION:-latest-full@sha256:e1355a6497d8250d76e62ec7e71eb9e48f3c6a713b2130a5ca1dd85c61a30aff}}
   antispam: &antispam-image ${ANTISPAM_IMAGE_TAG:-ghcr.io/mailu/rspamd:${ANTISPAM_IMAGE_VERSION:-2024.06.78@sha256:dbee59f1576c0c967d6e4344300eebddfdec124811f7caad08b492aab29a0760}}
   antivirus: &antivirus-image ${ANTIVIRUS_IMAGE_TAG:-clamav/clamav-debian:${ANTIVIRUS_IMAGE_VERSION:-1.4@sha256:56c14eaafe5570279199412c08f5ad91ebcf611f858bf7ad6db681ba14193d80}}
   webdav: &webdav-image ${WEBDAV_IMAGE_TAG:-ghcr.io/mailu/radicale:${WEBDAV_IMAGE_VERSION:-2024.06.78@sha256:d04aaaca604c6aca2fa47e5997137e7485ea1771856e5c05cd89f415ce24f3aa}}
