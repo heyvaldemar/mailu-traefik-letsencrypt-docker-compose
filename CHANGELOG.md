@@ -7,22 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Changed
-
-- **`ghcr.io/mailu/webmail:2024.06.78` moved to `ghcr.io/mailu/webmail:2024.06.79`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
-- **`ghcr.io/mailu/radicale:2024.06.78` moved to `ghcr.io/mailu/radicale:2024.06.79`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
-- **`ghcr.io/mailu/postfix:2024.06.78` moved to `ghcr.io/mailu/postfix:2024.06.79`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
-- **`ghcr.io/mailu/unbound:2024.06.78` moved to `ghcr.io/mailu/unbound:2024.06.79`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
-- **`ghcr.io/mailu/oletools:2024.06.78` moved to `ghcr.io/mailu/oletools:2024.06.79`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
-- **`ghcr.io/mailu/dovecot:2024.06.78` moved to `ghcr.io/mailu/dovecot:2024.06.79`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
-- **`ghcr.io/mailu/nginx:2024.06.78` moved to `ghcr.io/mailu/nginx:2024.06.79`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
-- **`ghcr.io/mailu/fetchmail:2024.06.78` moved to `ghcr.io/mailu/fetchmail:2024.06.79`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
-- **`ghcr.io/mailu/rspamd:2024.06.78` moved to `ghcr.io/mailu/rspamd:2024.06.79`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
-- **`ghcr.io/mailu/admin:2024.06.78` moved to `ghcr.io/mailu/admin:2024.06.79`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
-
-### Security
-
-- **`traefik:3.8` was rebuilt upstream**; the pin moved from `sha256:e7db1d52872c…` to `sha256:dfa0119fead6…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
+_(no unreleased changes yet)_
 
 ## [1.8.51] - 2026-12-10
 
