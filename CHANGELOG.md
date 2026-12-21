@@ -7,7 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-_(no unreleased changes yet)_
+### Changed
+
+- **`ghcr.io/mailu/webmail:2024.06.81` moved to `ghcr.io/mailu/webmail:2024.06.82`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
+- **`ghcr.io/mailu/radicale:2024.06.81` moved to `ghcr.io/mailu/radicale:2024.06.82`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
+- **`ghcr.io/mailu/postfix:2024.06.81` moved to `ghcr.io/mailu/postfix:2024.06.82`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
+- **`ghcr.io/mailu/unbound:2024.06.81` moved to `ghcr.io/mailu/unbound:2024.06.82`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
+- **`ghcr.io/mailu/oletools:2024.06.81` moved to `ghcr.io/mailu/oletools:2024.06.82`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
+- **`ghcr.io/mailu/dovecot:2024.06.81` moved to `ghcr.io/mailu/dovecot:2024.06.82`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
+- **`ghcr.io/mailu/nginx:2024.06.81` moved to `ghcr.io/mailu/nginx:2024.06.82`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
+- **`ghcr.io/mailu/fetchmail:2024.06.81` moved to `ghcr.io/mailu/fetchmail:2024.06.82`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
+- **`ghcr.io/mailu/rspamd:2024.06.81` moved to `ghcr.io/mailu/rspamd:2024.06.82`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
+- **`ghcr.io/mailu/admin:2024.06.81` moved to `ghcr.io/mailu/admin:2024.06.82`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
+
+### Security
+
+- **`clamav/clamav-debian:1.4` was rebuilt upstream**; the pin moved from `sha256:820a710efecb…` to `sha256:81a6fd83eccc…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
 
 ## [1.8.59] - 2026-12-20
 
