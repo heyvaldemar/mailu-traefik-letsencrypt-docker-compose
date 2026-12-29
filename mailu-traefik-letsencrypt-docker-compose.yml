@@ -8,18 +8,18 @@
 x-images:
   traefik: &traefik-image ${TRAEFIK_IMAGE_TAG:-traefik:${TRAEFIK_IMAGE_VERSION:-3.8@sha256:a1e9a176df2755977f22a6bc94c041180f5202c6ba15eb85942398dca19a9e3d}}
   redis: &redis-image ${REDIS_IMAGE_TAG:-redis:${REDIS_IMAGE_VERSION:-7.4@sha256:19f8c410eb398a34e767a57c9fd37cb9fb6e8c7b34439db8e8b856d861c10669}}
-  resolver: &resolver-image ${RESOLVER_IMAGE_TAG:-ghcr.io/mailu/unbound:${RESOLVER_IMAGE_VERSION:-2024.06.83@sha256:be49e2b2412e1732ca81f8289596102d5a6c76dd6b5bb3a2d9c04445b3766e76}}
-  front: &front-image ${FRONT_IMAGE_TAG:-ghcr.io/mailu/nginx:${FRONT_IMAGE_VERSION:-2024.06.83@sha256:f937a8a97a22a8485f699e76aec0069f31f57f09016783af8377e647f82900b1}}
-  admin: &admin-image ${ADMIN_IMAGE_TAG:-ghcr.io/mailu/admin:${ADMIN_IMAGE_VERSION:-2024.06.83@sha256:8e611acf4bbc0e3033d691b91b92c61de358eaa9aeea891273350d027607bef8}}
-  imap: &imap-image ${IMAP_IMAGE_TAG:-ghcr.io/mailu/dovecot:${IMAP_IMAGE_VERSION:-2024.06.83@sha256:4ef71018698333b2c3581b779374496778452f5d4788d846e84b252a2a9326c9}}
-  smtp: &smtp-image ${SMTP_IMAGE_TAG:-ghcr.io/mailu/postfix:${SMTP_IMAGE_VERSION:-2024.06.83@sha256:d721f3e54d369ed10b430e5a7103f983894f8b08fb908ef7dac6e14fd8dffe38}}
-  oletools: &oletools-image ${OLETOOLS_IMAGE_TAG:-ghcr.io/mailu/oletools:${OLETOOLS_IMAGE_VERSION:-2024.06.83@sha256:f51901b99483575c06368e2c7bf965399c814b6b0a412fcb47d0978371607968}}
+  resolver: &resolver-image ${RESOLVER_IMAGE_TAG:-ghcr.io/mailu/unbound:${RESOLVER_IMAGE_VERSION:-2024.06.84@sha256:aa918caceed34cf5b9aedcc1725ce40f84889b8394e2bec9f6810faf2a35bde9}}
+  front: &front-image ${FRONT_IMAGE_TAG:-ghcr.io/mailu/nginx:${FRONT_IMAGE_VERSION:-2024.06.84@sha256:e123fc814bbe75d662542acbc458c8c060e4c6abe7a7d434d1c3fe4a77d73636}}
+  admin: &admin-image ${ADMIN_IMAGE_TAG:-ghcr.io/mailu/admin:${ADMIN_IMAGE_VERSION:-2024.06.84@sha256:7e651e5f9e793e7b38b13cc2a936030239f1d4da81f7933957cb047ea1f383b3}}
+  imap: &imap-image ${IMAP_IMAGE_TAG:-ghcr.io/mailu/dovecot:${IMAP_IMAGE_VERSION:-2024.06.84@sha256:6dd673de836539261310c2c54d50af2906616c596bd10427c44caa1c4edefacd}}
+  smtp: &smtp-image ${SMTP_IMAGE_TAG:-ghcr.io/mailu/postfix:${SMTP_IMAGE_VERSION:-2024.06.84@sha256:231f55a980738bb8c21036c333b5dfaeee6a66aecb99dc7d8a05fd090746e456}}
+  oletools: &oletools-image ${OLETOOLS_IMAGE_TAG:-ghcr.io/mailu/oletools:${OLETOOLS_IMAGE_VERSION:-2024.06.84@sha256:29e10b34384050ff388aba7d87510a08130595e3ef7d146d72eaea6257a745cb}}
   fts-attachments: &fts-attachments-image ${FTS_ATTACHMENTS_IMAGE_TAG:-apache/tika:${FTS_ATTACHMENTS_IMAGE_VERSION:-latest-full@sha256:e1355a6497d8250d76e62ec7e71eb9e48f3c6a713b2130a5ca1dd85c61a30aff}}
-  antispam: &antispam-image ${ANTISPAM_IMAGE_TAG:-ghcr.io/mailu/rspamd:${ANTISPAM_IMAGE_VERSION:-2024.06.83@sha256:709fc47054dea1b3e90aebdc77a357f7032da609975f69568506679ba13621bb}}
+  antispam: &antispam-image ${ANTISPAM_IMAGE_TAG:-ghcr.io/mailu/rspamd:${ANTISPAM_IMAGE_VERSION:-2024.06.84@sha256:43202928ccbabd3a74475ee4a87383b5bdf4ce760de1042aa654dcb98a84eccd}}
   antivirus: &antivirus-image ${ANTIVIRUS_IMAGE_TAG:-clamav/clamav-debian:${ANTIVIRUS_IMAGE_VERSION:-1.4@sha256:47eee43941815ccc7af8883964370ee23b94b815a8245d82d0b33dceb61bda96}}
-  webdav: &webdav-image ${WEBDAV_IMAGE_TAG:-ghcr.io/mailu/radicale:${WEBDAV_IMAGE_VERSION:-2024.06.83@sha256:d90024035a4f5ff15f36a00eb382a4bd1f2a97698fcbb3e9ed1befefb0d036dd}}
-  fetchmail: &fetchmail-image ${FETCHMAIL_IMAGE_TAG:-ghcr.io/mailu/fetchmail:${FETCHMAIL_IMAGE_VERSION:-2024.06.83@sha256:9564794dea779764faa2d1849c036eb2d2cc815356d10cd042a24e926d88fd2a}}
-  webmail: &webmail-image ${WEBMAIL_IMAGE_TAG:-ghcr.io/mailu/webmail:${WEBMAIL_IMAGE_VERSION:-2024.06.83@sha256:9c5046b974c0a1248350f4b908ab7a798c54412393abb215e3343301a65eef82}}
+  webdav: &webdav-image ${WEBDAV_IMAGE_TAG:-ghcr.io/mailu/radicale:${WEBDAV_IMAGE_VERSION:-2024.06.84@sha256:245db518bec306b3e44a07c1096834e1ca6628e41ee2ea2475dfd0a3fb414b36}}
+  fetchmail: &fetchmail-image ${FETCHMAIL_IMAGE_TAG:-ghcr.io/mailu/fetchmail:${FETCHMAIL_IMAGE_VERSION:-2024.06.84@sha256:2e9f145bd7552836a6ca3608ce1341ef521893641e7f2c638b28fc78fee23070}}
+  webmail: &webmail-image ${WEBMAIL_IMAGE_TAG:-ghcr.io/mailu/webmail:${WEBMAIL_IMAGE_VERSION:-2024.06.84@sha256:191baeff18636756f62e191b98016ec8e57f9fdf5c47b33a1031eb3a6828d8d4}}
 
 networks:
   mailu-network:
